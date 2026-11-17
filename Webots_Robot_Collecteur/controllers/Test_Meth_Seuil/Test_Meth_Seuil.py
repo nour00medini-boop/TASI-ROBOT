@@ -1,7 +1,7 @@
 import math
 from pathlib import Path
 import numpy as np
-from controllers import Supervisor
+from controller import Supervisor
 from ultralytics import YOLO
 from scene import generer_objets, Z_UP
 
