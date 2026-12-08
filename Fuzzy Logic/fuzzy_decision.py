@@ -29,7 +29,7 @@ def build_fis_a():
     batt["haute"] = fuzz.trapmf(batt.universe, [50, 70, 100, 100])
 
     bac["vide"] = fuzz.trapmf(bac.universe, [0, 0, 30, 70])
-    bac["pleine"] = fuzz.trapmf(bac.universe, [50, 70, 100, 100])
+    bac["pleine"] = fuzz.trapmf(bac.universe, [70, 90, 100, 100])
 
     score["tres_basse"] = fuzz.trimf(score.universe, [0, 0, 25])
     score["basse"] = fuzz.trimf(score.universe, [25, 37.5, 50])

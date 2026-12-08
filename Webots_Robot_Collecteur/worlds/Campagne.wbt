@@ -1,0 +1,77 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+IMPORTABLE EXTERNPROTO "../protos/Canette.proto"
+IMPORTABLE EXTERNPROTO "../protos/Bouteille.proto"
+IMPORTABLE EXTERNPROTO "../protos/PaperCup.proto"
+IMPORTABLE EXTERNPROTO "../protos/Tissues.proto"
+IMPORTABLE EXTERNPROTO "../protos/AutreObjet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.35851991676525446 0.09595293229325082 0.9285776779930486 2.371452592792434
+  position 5.292220624544088 -7.883959589336847 5.6936566521444645
+}
+Background {
+  skyColor [
+    0.65 0.8 1
+  ]
+}
+DirectionalLight {
+  direction -0.5 -0.3 -1
+  intensity 1.5
+}
+RectangleArena {
+  floorSize 10 10
+  floorTileSize 1 1
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+  wallHeight 0.4
+}
+Pioneer3dx {
+  hidden position_0_0 -6.283048084690952
+  hidden position_0_1 1343.9761981287047
+  hidden position_0_2 1365.0535999104602
+  hidden linearVelocity_0 -0.22721678963745048 -0.1841976663191151 5.932485920794516e-11
+  hidden angularVelocity_0 -8.278772802966609e-08 -6.923045907226496e-08 -6.765007626478194e-05
+  hidden rotation_1 -0.5774032282732219 0.5773237878284115 0.5773237878237106 4.188869743980948
+  hidden position_1_0 -4098.970931740811
+  hidden linearVelocity_1 -0.22721134196957887 -0.18420438738100522 3.3632687797121725e-10
+  hidden angularVelocity_1 -7.7601162597834e-08 -6.501936096516688e-08 -6.813936645884372e-05
+  hidden rotation_2 -0.9999999999999999 0 0 2.334111459720173
+  hidden linearVelocity_2 -0.22721111967793228 -0.18420466217891762 3.9098961735617864e-10
+  hidden angularVelocity_2 4.912501040390289 -6.058657740143397 -0.0001433073291273447
+  hidden rotation_4 0.6649757891965954 -0.6649758084068574 -0.34002113760178415 2.4860776391735575
+  hidden linearVelocity_4 -0.22722814694704746 -0.18420165707059621 1.742773237479733e-08
+  hidden angularVelocity_4 1.8891034120870402 -2.3305152482757165 -8.412886428803053e-05
+  hidden rotation_9 -0.6298377370636447 0.6298377474265248 0.45454244783873426 3.994842762375014
+  hidden linearVelocity_9 -0.22721054298292126 -0.18418736954023043 -1.748180369455558e-08
+  hidden angularVelocity_9 1.8891006800263788 -2.3305118779075826 -8.41269599255496e-05
+  translation 1.8369239635310635 -3.070359186763858 0.09481477812164729
+  rotation 0.017311487614175922 0.0061323567320345634 0.9998313390754939 -2.460532284353568
+  controller "Campagne"
+  supervisor TRUE
+  extensionSlot [
+    Camera {
+      translation 0.2 0 0.3
+      rotation 0 1 0 0.35
+      fieldOfView 1
+      width 640
+      height 480
+      recognition Recognition {
+        maxRange 5
+      }
+    }
+    Lidar {
+      horizontalResolution 360
+      fieldOfView 6.2832
+      numberOfLayers 1
+      minRange 0.15
+      maxRange 5
+    }
+  ]
+}

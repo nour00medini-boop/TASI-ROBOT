@@ -1,0 +1,87 @@
+DBG: capteurs ok
+DBG: YOLO charge | methode = flou | campagne = True
+DBG: avant 1er step
+DBG: apres 1er step
+DBG: apres generer_objets
+DBG: apres 2e step
+DBG: 31 noeuds dans le monde
+DBG: 25 objets dans la liste
+DBG: base en (1.81, -3.10)
+DBG: boucle demarre
+DBG: 1ere detection ok
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=bouteille) conf=0.83 dist=2.80 bac=0 score=59.8 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=bouteille bac=33 %  batt=99 %  | bons=1 faux=0 vidages=0
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=bouteille) conf=0.90 dist=1.77 bac=33 score=74.9 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=bouteille bac=67 %  batt=97 %  | bons=2 faux=0 vidages=0
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=autre_objet) conf=0.80 dist=1.95 bac=67 score=72.4 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=autre_objet bac=100 %  batt=96 %  | bons=2 faux=1 vidages=0
+ETAT -> EXPLORER
+RETOUR BASE : bac plein (bac=100 %, batt=96 %)
+ETAT -> RETOUR_BASE
+ETAT -> VIDER
+VIDAGE OK : bac=0 %  batt=100 %  | bons=2 faux=1 vidages=1
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=autre_objet) conf=0.46 dist=4.88 bac=0 score=29.7 -> IGNORER
+ETAT -> IGNORER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=paper_cup) conf=0.43 dist=5.61 bac=0 score=27.1 -> IGNORER
+ETAT -> IGNORER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=tissues (reel=tissues) conf=0.41 dist=3.04 bac=0 score=32.0 -> IGNORER
+ETAT -> IGNORER
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=canette (reel=canette) conf=0.83 dist=2.46 bac=0 score=63.5 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=canette bac=33 %  batt=93 %  | bons=3 faux=1 vidages=1
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=bouteille (reel=bouteille) conf=0.85 dist=1.94 bac=33 score=72.8 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=bouteille bac=67 %  batt=92 %  | bons=4 faux=1 vidages=1
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=tissues (reel=tissues) conf=0.93 dist=1.13 bac=67 score=83.8 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=tissues bac=100 %  batt=92 %  | bons=4 faux=2 vidages=1
+ETAT -> EXPLORER
+RETOUR BASE : bac plein (bac=100 %, batt=92 %)
+ETAT -> RETOUR_BASE
+ETAT -> VIDER
+VIDAGE OK : bac=0 %  batt=100 %  | bons=4 faux=2 vidages=2
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=canette (reel=canette) conf=0.90 dist=1.96 bac=0 score=72.5 -> COLLECTER
+ETAT -> APPROCHER
+ETAT -> COLLECTER
+COLLECTE ! reel=canette bac=33 %  batt=98 %  | bons=5 faux=2 vidages=2
+ETAT -> EXPLORER
+ETAT -> ALIGNER
+EVALUER [flou] : YOLO=canette (reel=canette) conf=0.89 dist=1.74 bac=33 score=75.2 -> COLLECTER
+ETAT -> APPROCHER
+   approche trop longue : abandon
+ETAT -> EXPLORER
+FIN DE RUN : ok=5/10 faux=2 restants=5

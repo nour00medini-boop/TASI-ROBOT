@@ -4,6 +4,8 @@ import numpy as np
 from controller import Supervisor
 from ultralytics import YOLO
 from scene import generer_objets, Z_UP
+from collections import Counter
+CONF = Counter()
 
 
 def log(*a):
@@ -13,7 +15,8 @@ def log(*a):
 # ---------------- Réglages ----------------
 DEVICE = 0                    # mettre "cpu" si Webots plante encore (plus lent)
 CIBLES = {"canette", "bouteille", "paper_cup", "tissues"}
-TOUS = CIBLES | {"autre_objet"}
+TOUS =  CIBLES | {"autre_objet"}
+NOMS = {0: "canette", 1: "bouteille", 2: "paper_cup", 3: "tissues", 4: "autre_objet"}
 CORPS, SEUIL = 0.30, 0.80
 INVERSER_CAM = False
 D_COLLECTE = 0.45
@@ -135,7 +138,7 @@ def detecter():
     out = []
     for b in res.boxes:
         x1, y1, x2, y2 = b.xyxy[0].tolist()
-        nom = model.names[int(b.cls)]
+        nom = NOMS[int(b.cls)]
         if nom in CIBLES:
             xc = ((x1 + x2) / 2) / W
             d, i = viser(xc)
@@ -194,7 +197,13 @@ while robot.step(dt) != -1:
             if abs(err) < 0.06:
                 nom, conf, dist, idx = cible[0], cible[1], cible[4], cible[5]
                 ok = seuil_decide(conf, dist, batt, bac) and idx is not None
-                log(f"EVALUER : {nom} conf={conf:.2f} dist={dist:.2f} -> {'COLLECTER' if ok else 'IGNORER'}")
+                reel = OBJETS[idx]["nom"] if idx is not None else "?"
+                log(f"EVALUER : YOLO={nom} (reel={reel}) conf={conf:.2f} dist={dist:.2f} -> {'COLLECTER' if ok else 'IGNORER'}")
+                CONF[(reel, nom)] += 1
+                if sum(CONF.values()) % 10 == 0:
+                    log("---- tableau (reel -> YOLO) ----")
+                    for (r_, p_), n_ in sorted(CONF.items()):
+                        log(f"   reel={r_:11s} YOLO={p_:11s} : {n_}")
                 if ok:
                     cible_id = idx
                     changer("APPROCHER")

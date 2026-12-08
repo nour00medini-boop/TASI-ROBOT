@@ -1,0 +1,11 @@
+scenario,method,seed,status,n_valides,collected_ok,false_collect,false_trigger,missed,complete,sim_time,distance,batt_depleted,base_ok,base_fail,vidages
+nominal,seuil,9001,ok,4,4,1,1,0,1,207.2,52.69,0,1,0,1
+nominal,flou,9001,ok,4,4,1,1,0,1,213.3,52.29,0,1,0,1
+bruit,seuil,9001,ok,4,4,1,1,0,1,214.7,53.57,0,1,0,1
+bruit,flou,9001,ok,4,3,2,2,1,0,300.0,75.39,0,1,0,1
+ambigus,seuil,9001,ok,4,3,1,1,1,0,300.0,74.26,0,1,0,1
+ambigus,flou,9001,ok,4,4,1,1,0,1,204.6,52.44,0,1,0,1
+contraintes,seuil,9001,ok,6,4,3,3,2,0,300.0,73.35,0,2,0,2
+contraintes,flou,9001,ok,6,5,5,5,1,0,300.0,72.61,0,3,0,3
+dense,seuil,9001,ok,10,7,5,5,3,0,300.0,67.09,0,4,0,4
+dense,flou,9001,ok,10,5,2,2,5,0,300.0,44.03,0,2,0,2
