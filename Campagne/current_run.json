@@ -1,1 +1,1 @@
-{"n_par_type": 5, "extra_leurres": 0, "conf_noise": 0.0, "dist_noise": 0.0, "batt_init": 100, "bac_init": 0, "scenario": "dense", "method": "flou", "seed": 9001, "out_csv": "C:\\Users\\nourmedini\\Desktop\\TASI-ROBOT\\Campagne\\results_pilot.csv", "max_sim_time": 300}
+{"n_par_type": 5, "extra_leurres": 0, "conf_noise": 0.0, "dist_noise": 0.0, "batt_init": 100, "bac_init": 0, "scenario": "dense", "method": "flou", "seed": 9001, "out_csv": "C:\\Users\\nourmedini\\Desktop\\TASI-ROBOT\\campagne\\results_pilot.csv", "max_sim_time": 300}
