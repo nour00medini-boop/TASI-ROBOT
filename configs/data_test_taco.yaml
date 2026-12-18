@@ -1,0 +1,10 @@
+# Évaluation sur le split test TACO (images réelles).
+train: ../dataset/images/train   # exigé par YOLO même si non utilisé
+val: ../dataset/images/val
+test: ../dataset/images/test
+names:
+  0: canette
+  1: bouteille
+  2: paper_cup
+  3: tissues
+  4: autre_objet

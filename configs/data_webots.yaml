@@ -1,0 +1,10 @@
+# Jeu Webots seul (images générées par webots/controllers/Capture_Dataset).
+train: ../webots/dataset_webots/images/train
+val: ../webots/dataset_webots/images/val
+test: ../webots/dataset_webots/images/test
+names:
+  0: canette
+  1: bouteille
+  2: paper_cup
+  3: tissues
+  4: autre_objet

@@ -1,0 +1,11 @@
+# Core (fuzzy controller, campaign analysis, dataset tools)
+numpy
+scikit-fuzzy
+matplotlib
+pandas
+scipy
+pillow
+opencv-python
+
+# Object detection (training, evaluation, Webots controller)
+ultralytics

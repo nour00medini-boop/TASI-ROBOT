@@ -1,0 +1,12 @@
+# Modèle A : entraînement sur TACO (images réelles) uniquement.
+# Les chemins sont relatifs à ce fichier (configs/) : aucun réglage à faire.
+train:
+  - ../dataset/images/train
+val:
+  - ../dataset/images/val
+names:
+  0: canette
+  1: bouteille
+  2: paper_cup
+  3: tissues
+  4: autre_objet
